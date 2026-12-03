@@ -1,0 +1,16 @@
+=== pip config ===
+--- /etc/pip.conf
+
+[global]
+trusted-host = mirrors.aliyun.com
+index-url = http://mirrors.aliyun.com/pypi/simple
+        
+=== index reachability (pwntools simple page) ===
+  http=200  links=176  https://pypi.org/simple/pwntools/
+  http=200  links=176  https://mirrors.tuna.tsinghua.edu.cn/pypi/web/simple/pwntools/
+  http=403  links=0  http://mirrors.aliyun.com/pypi/simple/pwntools/
+  http=200  links=176  https://mirrors.cloud.tencent.com/pypi/simple/pwntools/
+  http=200  links=176  https://mirrors.ustc.edu.cn/pypi/simple/pwntools/
+
+=== try install from each working index ===
+--- trying https://pypi.org/simple

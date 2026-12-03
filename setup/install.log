@@ -1,0 +1,37 @@
+
+[1;36m==> 1/6 启用 i386 架构[0m
+    [1;32mOK[0m   i386 already enabled
+
+[1;36m==> 2/6 更新 apt 索引[0m
+    [1;32mOK[0m   apt-get update (0 fetches)
+
+[1;36m==> 3/6 安装编译/调试/32 位运行库[0m
+    [1;32mOK[0m   apt install 16 packages
+    [1;32mOK[0m   apt install checksec
+
+[1;36m==> 4/6 32 位编译与运行自检[0m
+    [1;32mOK[0m   gcc -m32 compile
+         /tmp/tmp.NbfbDwSTlG/probe32: ELF 32-bit LSB pie executable, Intel 80386, version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux.so.2, BuildID[sha1]=cfddcc4316c9432160d49eeda10aac4567cfd729, for GNU/Linux 3.2.0, not stripped
+    [1;32mOK[0m   run: sizeof(void*)=4
+
+[1;36m==> 5/6 安装 pwntools 与辅助工具[0m
+         Python 3.10.12
+    [1;32mOK[0m   pip upgraded
+    [1;31mFAIL[0m pip install failed -> /tmp/pip-pwn.log
+Looking in indexes: http://mirrors.aliyun.com/pypi/simple
+ERROR: Could not find a version that satisfies the requirement pwntools (from versions: none)
+ERROR: No matching distribution found for pwntools
+
+[1;36m==> 6/6 验收[0m
+    [1;32mOK[0m   gcc --version                      gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0
+    [1;32mOK[0m   gdb --version                      GNU gdb (Ubuntu 12.1-0ubuntu1~22.04.3) 12.1
+    [1;32mOK[0m   readelf --version                  GNU readelf (GNU Binutils for Ubuntu) 2.38
+    [1;32mOK[0m   objdump --version                  GNU objdump (GNU Binutils for Ubuntu) 2.38
+    [1;32mOK[0m   python3 --version                  Python 3.10.12
+    [1;31mFAIL[0m import pwn                         Traceback (most recent call last):
+    [1;31mFAIL[0m pwn checksec                       /usr/bin/python3: No module named pwn
+    [1;31mFAIL[0m ROPgadget                          install_toolchain.sh: line 90: ROPgadget: command not found
+    [1;32mOK[0m   32-bit interp                      lrwxrwxrwx 1 root root 28 Nov  6 01:18 /lib/ld-linux.so.2 -> i386-linux-gnu/ld-linux.so.2
+    glibc: ldd (Ubuntu GLIBC 2.35-0ubuntu3.8) 2.35
+
+[1;36m==> 完成，失败项: 1[0m

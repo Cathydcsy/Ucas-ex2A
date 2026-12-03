@@ -1,0 +1,36 @@
+# Keep the repository scoped to the experiment source and verification files.
+/*
+!/.gitignore
+!/work/
+!/setup/
+!/tools/
+!/checks/
+!/targets/
+/targets/*
+!/targets/ex2a/
+
+# Python caches.
+__pycache__/
+*.pyc
+*.pyo
+
+# Local archives and backups.
+lab2_backup.tar.gz
+lab2_before_comment_clean/
+backup/
+backups/
+backup*/
+*_backup*/
+*.bak/
+*备份*/
+
+# Reports, recordings, scripts for recording, and the local file list.
+*.pdf
+*.doc
+*.docx
+*.mp4
+录屏操作清单_EX2A.md
+录屏口播稿_EX2A.md
+README
+README.*
+files.txt

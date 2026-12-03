@@ -1,0 +1,269 @@
+{
+  "generated_at": "2026-11-30T10:27:38+08:00",
+  "script": "/root/lab2/tools/env_check.py",
+  "os": {
+    "platform": "Linux-5.15.0-78-generic-x86_64-with-glibc2.35",
+    "system": "Linux",
+    "release": "5.15.0-78-generic",
+    "version": "#85-Ubuntu SMP Fri Jul 7 15:25:09 UTC 2023",
+    "machine": "x86_64",
+    "processor": "x86_64",
+    "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+    "python_impl": "CPython",
+    "hostname": "autodl-container-2zren3dmja-28aff262",
+    "is_admin": true,
+    "cpu_count": 128,
+    "os_release": {
+      "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+      "NAME": "Ubuntu",
+      "VERSION_ID": "22.04",
+      "VERSION": "22.04.5 LTS (Jammy Jellyfish)",
+      "VERSION_CODENAME": "jammy",
+      "ID": "ubuntu",
+      "ID_LIKE": "debian",
+      "HOME_URL": "https://www.ubuntu.com/",
+      "SUPPORT_URL": "https://help.ubuntu.com/",
+      "BUG_REPORT_URL": "https://bugs.launchpad.net/ubuntu/",
+      "PRIVACY_POLICY_URL": "https://www.ubuntu.com/legal/terms-and-policies/privacy-policy",
+      "UBUNTU_CODENAME": "jammy"
+    },
+    "kernel": "Linux autodl-container-2zren3dmja-28aff262 5.15.0-78-generic #85-Ubuntu SMP Fri Jul 7 15:25:09 UTC 2023 x86_64 x86_64 x86_64 GNU/Linux",
+    "container_hints": {
+      "cgroup1": "0::/\n",
+      "dockerenv": true,
+      "mountinfo_sample": [
+        "1849 1559 0:81 / / rw,relatime - overlay overlay rw,lowerdir=/data/docker/overlay2/l/NDAU6WXD2DAORUEY5DSL6TEG4A:/data/docker/overlay2/l/DLARW2MLPCXOMVEO4TICOQBXWR:/data/docker/overlay2/l/VVJN6NZMXTQ7K2N2IZQOWAMV74:/data/docker/overlay2/l/PJQLFQPIG3LE7ZCZCMZVIZ4M7H:/data/docker/overlay2/l/Z2C5IK3Z7YQW5BLOIO65UDOZZ3:/data/docker/overlay2/l/QNMLHHWC2VJ6D5EVCGTPLPE2ZM:/data/docker/overlay2/l/RW4DHKIM2HHTYF2OMEETJ4KIYV:/data/docker/overlay2/l/UQG6KEO4IV3WFYTQ6SAF2P36NG:/data/docker/overlay2/l/YKWV4ZXBTQHPFULFCYRCHKOYXP:/data/docker/overlay2/l/2XVPHKPKGOB4PEX6UY66KHEL5S:/data/docker/overlay2/l/JAJEXVXXOC7OSEA4HF6LROQNAC:/data/docker/overlay2/l/4XFXB2MAH3HJZGL2DLB3VG2FXM:/data/docker/overlay2/l/MCMECKG3DFW7AT5AELJ5RUIGIF:/data/docker/overlay2/l/AWRVA7ESSQOCALVA4CI2ZAUQ6T:/data/docker/overlay2/l/SN3CYLDCVK5JBJVNNISBTOE3GU:/data/docker/overlay2/l/HI5LSIFZY7BAA7SGGVY3DTQVHT:/data/docker/overlay2/l/JEV7T3O3LV5WL6OAOSIA2KITZ6:/data/docker/overlay2/l/TIIHGGLOZV6DZ7U3RWQQZJRUIJ:/data/docker/overlay2/l/SVRGF4W6MQZSBE6QXPF7FQ5VBX:/data/docker/overlay2/l/XSSDLBH4EPWQMV5TG56XZKO5GN:/data/docker/overlay2/l/TYCER246VYIRL7XAYM6B72ISTI,upperdir=/data/docker/overlay2/4c8369dd88cfa9aefb1a8a5b78d622839b669203964e1def14424006b9ee8c2c/diff,workdir=/data/docker/overlay2/4c8369dd88cfa9aefb1a8a5b78d622839b669203964e1def14424006b9ee8c2c/work\n",
+        "1901 1849 9:0 /docker/volumes/autodl-container-2zren3dmja-28aff262-boot/_data /init rw,relatime master:141 - xfs /dev/md0 rw,attr2,inode64,logbufs=8,logbsize=32k,sunit=1024,swidth=2048,prjquota\n"
+      ]
+    }
+  },
+  "toolchain": {
+    "gcc": {
+      "present": true,
+      "path": "/usr/bin/gcc",
+      "version": "gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0",
+      "ok": true
+    },
+    "g++": {
+      "present": true,
+      "path": "/usr/bin/g++",
+      "version": "g++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0",
+      "ok": true
+    },
+    "clang": {
+      "present": false,
+      "path": null,
+      "version": null
+    },
+    "gdb": {
+      "present": true,
+      "path": "/usr/bin/gdb",
+      "version": "GNU gdb (Ubuntu 12.1-0ubuntu1~22.04.3) 12.1",
+      "ok": true
+    },
+    "ld": {
+      "present": true,
+      "path": "/usr/bin/ld",
+      "version": "GNU ld (GNU Binutils for Ubuntu) 2.38",
+      "ok": true
+    },
+    "make": {
+      "present": true,
+      "path": "/usr/bin/make",
+      "version": "GNU Make 4.3",
+      "ok": true
+    },
+    "git": {
+      "present": true,
+      "path": "/usr/bin/git",
+      "version": "git version 2.34.1",
+      "ok": true
+    },
+    "readelf": {
+      "present": true,
+      "path": "/usr/bin/readelf",
+      "version": "GNU readelf (GNU Binutils for Ubuntu) 2.38",
+      "ok": true
+    },
+    "objdump": {
+      "present": true,
+      "path": "/usr/bin/objdump",
+      "version": "GNU objdump (GNU Binutils for Ubuntu) 2.38",
+      "ok": true
+    },
+    "nm": {
+      "present": true,
+      "path": "/usr/bin/nm",
+      "version": "GNU nm (GNU Binutils for Ubuntu) 2.38",
+      "ok": true
+    },
+    "strings": {
+      "present": true,
+      "path": "/usr/bin/strings",
+      "version": "GNU strings (GNU Binutils for Ubuntu) 2.38",
+      "ok": true
+    },
+    "file": {
+      "present": true,
+      "path": "/usr/bin/file",
+      "version": "file-5.41",
+      "ok": true
+    },
+    "patchelf": {
+      "present": false,
+      "path": null,
+      "version": null
+    },
+    "checksec": {
+      "present": true,
+      "path": "/usr/local/bin/checksec",
+      "version": "Warning: _curses.error: setupterm: could not find terminfo database",
+      "ok": false
+    },
+    "ROPgadget": {
+      "present": true,
+      "path": "/usr/local/bin/ROPgadget",
+      "version": "Version:        ROPgadget v7.7",
+      "ok": true
+    },
+    "ropper": {
+      "present": false,
+      "path": null,
+      "version": null
+    },
+    "one_gadget": {
+      "present": false,
+      "path": null,
+      "version": null
+    },
+    "python3": {
+      "present": true,
+      "path": "/usr/bin/python3",
+      "version": "Python 3.10.12",
+      "ok": true
+    },
+    "pip3": {
+      "present": true,
+      "path": "/usr/bin/pip3",
+      "version": "pip 22.0.2 from /usr/lib/python3/dist-packages/pip (python 3.10)",
+      "ok": true
+    },
+    "curl": {
+      "present": true,
+      "path": "/usr/bin/curl",
+      "version": "curl 7.81.0 (x86_64-pc-linux-gnu) libcurl/7.81.0 OpenSSL/3.0.2 zlib/1.2.11 brotli/1.0.9 zstd/1.4.8 libidn2/2.3.2 libpsl/0.21.0 (+libidn2/2.3.2) libssh/0.9.6/openssl/zlib nghttp2/1.43.0 librtmp/2.3 OpenLDAP/2.5.18",
+      "ok": true
+    },
+    "unzip": {
+      "present": true,
+      "path": "/usr/bin/unzip",
+      "version": "UnZip 6.00 of 20 April 2009, by Debian. Original by Info-ZIP.",
+      "ok": true
+    },
+    "dpkg": {
+      "present": true,
+      "path": "/usr/bin/dpkg",
+      "version": "Debian 'dpkg' package management program version 1.21.1 (amd64).",
+      "ok": true
+    },
+    "apt-get": {
+      "present": true,
+      "path": "/usr/bin/apt-get",
+      "version": "apt 2.4.13 (amd64)",
+      "ok": true
+    },
+    "pip(interpreter)": {
+      "present": true,
+      "path": "/usr/bin/python3",
+      "version": "pip 22.0.2 from /usr/lib/python3/dist-packages/pip (python 3.10)"
+    },
+    "pypi_reachable": {
+      "present": true,
+      "path": null,
+      "version": "HTTP 200"
+    }
+  },
+  "libc": {
+    "ldd": "ldd (Ubuntu GLIBC 2.35-0ubuntu3.8) 2.35",
+    "ldd_raw": [
+      "ldd (Ubuntu GLIBC 2.35-0ubuntu3.8) 2.35",
+      "Copyright (C) 2022 Free Software Foundation, Inc.",
+      "This is free software; see the source for copying conditions.  There is NO"
+    ],
+    "/lib/x86_64-linux-gnu/libc.so.6": true,
+    "/lib/i386-linux-gnu/libc.so.6": true,
+    "/lib32/libc.so.6": true,
+    "libc_version_direct": "GNU C Library (Ubuntu GLIBC 2.35-0ubuntu3.18) stable release version 2.35.",
+    "gnu_libc": "glibc 2.35"
+  },
+  "python_packages": {
+    "pwn": {
+      "present": true,
+      "version": "unknown",
+      "error": null
+    },
+    "pwnlib": {
+      "present": true,
+      "version": "4.15.1",
+      "error": null
+    },
+    "elftools": {
+      "present": true,
+      "version": "0.33",
+      "error": null
+    },
+    "capstone": {
+      "present": true,
+      "version": "6.0.0",
+      "error": null
+    },
+    "keystone": {
+      "present": false,
+      "version": null,
+      "error": "Traceback (most recent call last):"
+    },
+    "pwnypack": {
+      "present": false,
+      "version": null,
+      "error": "Traceback (most recent call last):"
+    },
+    "ropper": {
+      "present": false,
+      "version": null,
+      "error": "Traceback (most recent call last):"
+    },
+    "angr": {
+      "present": false,
+      "version": null,
+      "error": "Traceback (most recent call last):"
+    }
+  },
+  "runtime_32bit": {
+    "ld_linux_so_2": true,
+    "ld_linux_so_2_alt": true,
+    "i386_libc": true,
+    "foreign_architectures": [
+      "i386"
+    ],
+    "gcc_m32_compile": {
+      "ok": true,
+      "stderr": []
+    },
+    "gcc_m32_file": "/root/lab2/tools/../checks/_tmp32/probe32: ELF 32-bit LSB pie executable, Intel 80386, version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux.so.2, BuildID[sha1]=cfddcc4316c9432160d49eeda10aac4567cfd729, for GNU/Linux 3.2.0, not stripped",
+    "gcc_m32_run": "sizeof(void*)=4",
+    "supported": true,
+    "reason": null
+  },
+  "security": {
+    "randomize_va_space": "2",
+    "core_pattern": "|/usr/share/apport/apport -p%p -s%s -c%c -d%d -P%P -u%u -g%g -- %E",
+    "ulimit_c": "unlimited",
+    "capabilities": "Current: cap_chown,cap_dac_override,cap_fowner,cap_fsetid,cap_kill,cap_setgid,cap_setuid,cap_setpcap,cap_net_bind_service,cap_net_raw,cap_sys_chroot,cap_mknod,cap_audit_write,cap_setfcap=ep"
+  },
+  "resources": {
+    "meminfo": "MemTotal:       527978048 kB",
+    "disk": "overlay          30G  943M   30G   4% /",
+    "network": "bash: line 1: ip: command not found",
+    "cwd": "/root"
+  }
+}
